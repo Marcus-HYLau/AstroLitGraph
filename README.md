@@ -103,6 +103,16 @@ The tests cover bibliographic conflicts, duplicate selection, text evidence, aut
 
 When reporting a mismatch, include a public DOI, the affected view, the expected result and the extension version. Remove private text and personal records from screenshots.
 
-## Attribution
+## Citation
+
+If you use AstroLitGraph in a publication, please cite the version you used.
+The [citation metadata](CITATION.cff) describe the following release.
+
+> Lau, M. H. (2027). *AstroLitGraph* (Version 0.6.2) [Computer software]. GitHub. https://github.com/Marcus-HYLau/AstroLitGraph/tree/v0.6.2
+
+## License and attribution
+
+Original AstroLitGraph code and documentation are distributed under the [MIT License](LICENSE).
+Bundled third-party software, citation styles, locale files and images retain their respective terms.
 
 See [third-party notices](docs/NOTICE.md) for bundled software, styles and astronomical images. The design notes in [PROJECT.md](PROJECT.md) describe the original scope. This README describes version 0.6.2.

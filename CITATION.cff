@@ -1,0 +1,24 @@
+cff-version: "1.2.0"
+message: "If you use AstroLitGraph in your research, please cite the software using the metadata below."
+type: software
+title: AstroLitGraph
+authors:
+  - family-names: Lau
+    given-names: Marcus Haoyang
+    website: "https://github.com/Marcus-HYLau"
+version: "0.6.2"
+date-released: "2027-01-01"
+repository-code: "https://github.com/Marcus-HYLau/AstroLitGraph"
+url: "https://github.com/Marcus-HYLau/AstroLitGraph/tree/v0.6.2"
+license: MIT
+abstract: >-
+  AstroLitGraph is a Chrome extension for exploring astronomical literature.
+  It extracts data availability statements and software references from local
+  PDFs, supports BibTeX deduplication, and maps coauthorship using public
+  bibliographic records.
+keywords:
+  - astronomy
+  - data provenance
+  - scientific software
+  - bibliography
+  - coauthorship networks
