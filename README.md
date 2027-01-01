@@ -118,11 +118,7 @@ The [citation metadata](CITATION.cff) describe the following release.
 
 ## License and attribution
 
-Original AstroLitGraph code and documentation are distributed under the [MIT License](LICENSE)
-[![JavaScript](https://img.shields.io/badge/JavaScript-323330?logo=javascript&logoColor=F7DF1E)](extension/app.js)
-[![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)](extension/index.html)
-[![CSS](https://img.shields.io/badge/CSS-663399?logo=css&logoColor=white)](extension/style.css)
-[![Citation: CFF 1.2.0](https://img.shields.io/badge/Citation-CFF%201.2.0-007ACC)](CITATION.cff).
+Original AstroLitGraph code and documentation are distributed under the [MIT License](LICENSE) .
 Bundled third-party software, citation styles, locale files and images retain their respective terms.
 
 See [third-party notices](docs/NOTICE.md) for bundled software, styles and astronomical images. The design notes in [PROJECT.md](PROJECT.md) describe the original scope. This README describes version 0.6.2.
