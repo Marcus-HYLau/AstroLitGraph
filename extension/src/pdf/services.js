@@ -1,13 +1,13 @@
-import { doi, arxiv, analyze, uid } from "./core.js";
+import { doi, arxiv, analyze, uid } from "../literature/core.js";
 export async function readPDF(
   file,
   onProgress = () => {},
   onCover = () => {},
   onEvidence = () => {},
 ) {
-  const pdf = await import("./vendor/pdf.min.mjs");
+  const pdf = await import("../../vendor/pdf/pdf.min.mjs");
   pdf.GlobalWorkerOptions.workerSrc = new URL(
-    "./vendor/pdf.worker.min.mjs",
+    "../../vendor/pdf/pdf.worker.min.mjs",
     import.meta.url,
   ).href;
   const doc = await pdf.getDocument({

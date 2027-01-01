@@ -367,7 +367,7 @@ body {
   z-index: -1;
   background:
     linear-gradient(180deg, #030b19e6, #08152677 40%, #030a15b3),
-    url(orion.jpg) center/cover;
+    url(../../assets/images/orion.jpg) center/cover;
 }
 .sky i {
   position: absolute;

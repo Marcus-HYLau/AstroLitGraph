@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { validId, direct, infer } from "../extension/identity.js";
+import { validId, direct, infer } from "../extension/src/research/identity.js";
 const du = "0000-0002-3954-617X",
   liu = "0009-0004-1140-6951";
 const people = [

@@ -6,7 +6,7 @@
   "description": "Astronomy literature \u2022 BibTeX \u2022 Data provenance \u2022 Collaboration graph",
   "permissions": ["sidePanel", "activeTab", "scripting"],
   "background": {
-    "service_worker": "background.js"
+    "service_worker": "src/platform/background.js"
   },
   "action": {
     "default_title": "AstroLitGraph"

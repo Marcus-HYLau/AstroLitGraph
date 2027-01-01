@@ -1,4 +1,4 @@
-import { doi, normalize, uid } from "./core.js";
+import { doi, normalize, uid } from "../literature/core.js";
 const oa = "https://api.openalex.org",
   cr = "https://api.crossref.org/works";
 const enc = encodeURIComponent;

@@ -1,9 +1,9 @@
 # AstroLitGraph
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-2ea44f.svg)](LICENSE)
-[![JavaScript](https://img.shields.io/badge/JavaScript-323330?logo=javascript&logoColor=F7DF1E)](extension/app.js)
+[![JavaScript](https://img.shields.io/badge/JavaScript-323330?logo=javascript&logoColor=F7DF1E)](extension/src/ui/app.js)
 [![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)](extension/index.html)
-[![CSS](https://img.shields.io/badge/CSS-663399?logo=css&logoColor=white)](extension/style.css)
+[![CSS](https://img.shields.io/badge/CSS-663399?logo=css&logoColor=white)](extension/src/ui/style.css)
 [![Citation: CFF 1.2.0](https://img.shields.io/badge/Citation-CFF%201.2.0-007ACC)](CITATION.cff)
 [![AI-assisted: OpenAI](https://img.shields.io/badge/AI--assisted-OpenAI-10A37F)](#contributors)
 
@@ -15,7 +15,7 @@ AstroLitGraph is a Chrome extension for reading astronomical literature. It extr
 
 Version **0.6.2** · Chrome 116+ · Manifest V3 · English, 简体中文, Español
 
-![Four example evidence cards with availability filters, page numbers and links to archive portals](docs/evidence-en.jpg)
+![Four example evidence cards with availability filters, page numbers and links to archive portals](docs/images/evidence-en.jpg)
 
 *Figure 1. A synthetic example in the English interface. The cards distinguish a public data release, access on request, a future release, and a statement of non-availability. The statements illustrate the classifier and make no claims about the archives themselves.*
 
@@ -101,12 +101,22 @@ npm test
 
 The tests cover bibliographic conflicts, duplicate selection, text evidence, author identification and collaboration counts. Mocked responses isolate matching rules from changes in public catalogs. Passing tests do not measure identity precision, OCR accuracy or live service availability.
 
-| Source | Responsibility |
+## Repository layout
+
+The Chrome entry points stay in [extension/](extension/). Load this directory directly in Chrome.
+
+| Directory | Contents |
 | --- | --- |
-| `extension/services.js`, `ocr.js` | PDF ingestion, page extraction and OCR |
-| `extension/catalog.js`, `identity.js`, `network.js` | Record resolution, identity evidence and coauthorship aggregation |
-| `extension/core.js`, `styles.js` | BibTeX processing, evidence rules and citation formatting |
-| `extension/app.js`, `style.css`, `i18n.js` | Local state, rendering and translations |
+| [extension/src/ui](extension/src/ui/) | Page rendering, translations, icons and styles |
+| [extension/src/platform](extension/src/platform/) | Chrome service worker and tab management |
+| [extension/src/pdf](extension/src/pdf/) | PDF ingestion, page extraction and OCR |
+| [extension/src/literature](extension/src/literature/) | BibTeX, evidence extraction and citation formatting |
+| [extension/src/research](extension/src/research/) | Catalog queries, author identification and collaboration graphs |
+| [extension/assets/images](extension/assets/images/) | Astronomical imagery |
+| [extension/vendor](extension/vendor/) | Bundled PDF, OCR and citation libraries with their notices |
+| [tests](tests/) | Node.js regression tests |
+| [docs](docs/) | User guide, design notes, comparison, third-party notices and screenshots |
+
 
 When reporting a mismatch, include a public DOI, the affected view, the expected result and the extension version. Remove private text and personal records from screenshots.
 
@@ -127,4 +137,4 @@ The [citation metadata](CITATION.cff) describe the following release.
 Original AstroLitGraph code and documentation are distributed under the [MIT License](LICENSE).
 Bundled third-party software, citation styles, locale files and images retain their respective terms.
 
-See [third-party notices](docs/NOTICE.md) for bundled software, styles and astronomical images. The design notes in [PROJECT.md](PROJECT.md) describe the original scope. This README describes version 0.6.2.
+See [third-party notices](docs/NOTICE.md) for bundled software, styles and astronomical images. The design notes in [PROJECT.md](docs/PROJECT.md) describe the original scope. This README describes version 0.6.2.

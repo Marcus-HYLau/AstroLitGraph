@@ -1,6 +1,6 @@
 import { icon } from "./icons.js";
-import { profile } from "./network.js";
-import { verify, authorWorks } from "./identity.js";
+import { profile } from "../research/network.js";
+import { verify, authorWorks } from "../research/identity.js";
 import { t } from "./i18n.js";
 import {
   invalidCitation,
@@ -12,9 +12,9 @@ import {
   reference,
   issues,
   rekey,
-} from "./core.js";
-import { readPDF, current } from "./services.js";
-import { lookup, linked, online, collaborators } from "./catalog.js";
+} from "../literature/core.js";
+import { readPDF, current } from "../pdf/services.js";
+import { lookup, linked, online, collaborators } from "../research/catalog.js";
 const inPanel = location.pathname.endsWith("/panel.html");
 const $ = (s) => document.querySelector(s);
 const esc = (v) =>
@@ -1260,7 +1260,7 @@ function render() {
     const paper = p,
       style = format;
     run(async () => {
-      const { formatEntry } = await import("./styles.js");
+      const { formatEntry } = await import("../literature/styles.js");
       pre.textContent = await formatEntry(paper, style);
     });
   }

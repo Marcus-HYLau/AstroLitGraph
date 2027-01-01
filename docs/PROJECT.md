@@ -1,6 +1,6 @@
 # AstroLitGraph · 浏览器插件设计与开发约定
 
-本文为初始设计目标。0.6.0 使用原生 ES Modules、PDF.js、citeproc-js、SVG 和 IndexedDB，实际功能与差异见 README.md。本文记录产品边界、实现选择和验收条件，可直接用于拆分 GitHub Issues。
+本文为初始设计目标。0.6.0 使用原生 ES Modules、PDF.js、citeproc-js、SVG 和 IndexedDB，实际功能与差异见 [README](../README.md)。本文记录产品边界、实现选择和验收条件，可直接用于拆分 GitHub Issues。
 
 ## 1. 项目需求和边界
 

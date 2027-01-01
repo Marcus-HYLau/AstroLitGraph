@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { profile } from "../extension/network.js";
+import { profile } from "../extension/src/research/network.js";
 test("DOI counts, external coauthors, ambiguous and inconsistent author records", () => {
   const paper = { doi: "10.1000/home", title: "Home", year: 2026 };
   const team = [

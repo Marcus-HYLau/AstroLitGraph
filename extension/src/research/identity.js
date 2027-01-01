@@ -1,4 +1,4 @@
-import { normalize, doi } from "./core.js";
+import { normalize, doi } from "../literature/core.js";
 const name = (a) =>
   normalize([a.given, a.family].filter(Boolean).join(" ") || a.name);
 function unique(people, k, key) {

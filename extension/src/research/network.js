@@ -1,4 +1,4 @@
-import { doi, normalize } from "./core.js";
+import { doi, normalize } from "../literature/core.js";
 import { validId } from "./identity.js";
 const full = (x) =>
   [x.given, x.family].filter(Boolean).join(" ") || x.name || "";

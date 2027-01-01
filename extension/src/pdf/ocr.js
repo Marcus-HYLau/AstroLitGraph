@@ -1,5 +1,5 @@
-import Tesseract from "./vendor/ocr/tesseract.esm.min.js";
-const base = new URL("./vendor/ocr/", import.meta.url).href;
+import Tesseract from "../../vendor/ocr/tesseract.esm.min.js";
+const base = new URL("../../vendor/ocr/", import.meta.url).href;
 export function createReader() {
   return Tesseract.createWorker("eng", 1, {
     workerBlobURL: false,

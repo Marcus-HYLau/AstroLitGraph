@@ -5,7 +5,7 @@ import {
   similarity,
   linked,
   collaborators,
-} from "../extension/catalog.js";
+} from "../extension/src/research/catalog.js";
 const title = "Magnetic field evolution in clusters";
 function mock(t, fn) {
   t.mock.method(globalThis, "fetch", async (url) => {

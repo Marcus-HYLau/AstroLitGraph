@@ -8,7 +8,7 @@ import {
   analyze,
   rekey,
   reference,
-} from "../extension/core.js";
+} from "../extension/src/literature/core.js";
 test("BibTeX preservation and conflicts", () => {
   const items = parseBib(
     '% test\n@string{ApJ="Journal"}\n@article{A,title={{Dust} 1},doi={10.1234/abc},journal=ApJ,x={misc}}\n@article{B,title="Dust 1",doi="https://doi.org/10.1234/ABC"}\n@book{A,title={Other}}',

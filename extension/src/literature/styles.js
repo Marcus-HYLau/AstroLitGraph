@@ -1,4 +1,4 @@
-import CSL from "./vendor/citeproc.js";
+import CSL from "../../vendor/citations/citeproc.js";
 const files = {
   "GB/T 7714-2015": "china-national-standard-gb-t-7714-2015-numeric",
   APA: "apa",
@@ -6,7 +6,7 @@ const files = {
   Chicago: "chicago-author-date",
 };
 const read = async (name) =>
-  (await fetch(new URL("./vendor/" + name, import.meta.url))).text();
+  (await fetch(new URL("../../vendor/citations/" + name, import.meta.url))).text();
 const locales = Promise.all([read("zh-CN.xml"), read("en-US.xml")]);
 function author(name) {
   const [family, given] = name.split(/,\s*/);
