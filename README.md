@@ -5,6 +5,7 @@
 [![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)](extension/index.html)
 [![CSS](https://img.shields.io/badge/CSS-663399?logo=css&logoColor=white)](extension/style.css)
 [![Citation: CFF 1.2.0](https://img.shields.io/badge/Citation-CFF%201.2.0-007ACC)](CITATION.cff)
+[![AI-assisted: OpenAI](https://img.shields.io/badge/AI--assisted-OpenAI-10A37F)](#contributors)
 
 **Trace an astronomy paper from its bibliography to the data, software, and people behind it.**
 
