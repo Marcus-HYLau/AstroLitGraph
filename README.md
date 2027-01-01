@@ -14,9 +14,9 @@ AstroLitGraph is a Chrome extension for reading astronomical literature. It extr
 
 Version **0.6.2** · Chrome 116+ · Manifest V3 · English, 简体中文, Español
 
-![Four example evidence cards with availability filters, page numbers and links to archive portals](docs/evidence.jpg)
+![Four example evidence cards with availability filters, page numbers and links to archive portals](docs/evidence-en.jpg)
 
-*Figure 1. A synthetic example in the Chinese interface. The cards distinguish a public data release, access on request, a future release, and a statement of non-availability. The statements illustrate the classifier and make no claims about the archives themselves.*
+*Figure 1. A synthetic example in the English interface. The cards distinguish a public data release, access on request, a future release, and a statement of non-availability. The statements illustrate the classifier and make no claims about the archives themselves.*
 
 ## Quick start
 
@@ -109,6 +109,11 @@ The tests cover bibliographic conflicts, duplicate selection, text evidence, aut
 
 When reporting a mismatch, include a public DOI, the affected view, the expected result and the extension version. Remove private text and personal records from screenshots.
 
+## Contributors
+
+- **[Marcus Haoyang Lau](https://github.com/Marcus-HYLau)** — Project lead and maintainer. Defined the scientific scope, research workflows, and interface requirements.
+- **GPT (OpenAI)** — AI assistant for implementation, interface design, testing, and documentation.
+
 ## Citation
 
 If you use AstroLitGraph in a publication, please cite the version you used.
@@ -118,7 +123,7 @@ The [citation metadata](CITATION.cff) describe the following release.
 
 ## License and attribution
 
-Original AstroLitGraph code and documentation are distributed under the [MIT License](LICENSE) .
+Original AstroLitGraph code and documentation are distributed under the [MIT License](LICENSE).
 Bundled third-party software, citation styles, locale files and images retain their respective terms.
 
 See [third-party notices](docs/NOTICE.md) for bundled software, styles and astronomical images. The design notes in [PROJECT.md](PROJECT.md) describe the original scope. This README describes version 0.6.2.
