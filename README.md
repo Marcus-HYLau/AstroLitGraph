@@ -1,5 +1,7 @@
 # AstroLitGraph
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-2ea44f.svg)](LICENSE)
+
 **Trace an astronomy paper from its bibliography to the data, software, and people behind it.**
 
 [Quick start](#quick-start) · [Worked example](#worked-example) · [Methods](#methods-and-interpretation) · [中文使用指南](docs/guide-zh.md) · [Validation](#validation)
